@@ -1,0 +1,13 @@
+=== Lean 4.35.0 Check (sh check_lean.sh) ===
+'KineticSeries.ratio_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KineticSeries.radius_cost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KineticSeries.analytic_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KineticSeries.geometric_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'KineticSeries.simultaneous_cutoff' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== Python Verifier (python3 -I -B verify_pc1128.py --stress) ===
+Scattering identities and exponents passed.
+Factorial weights through order 160 passed.
+Ordered tree bounds through degree 2048 passed.
+Count and label checks through population 320 passed.
+All exact checks passed.
